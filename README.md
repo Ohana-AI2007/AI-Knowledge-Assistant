@@ -151,33 +151,9 @@ streamlit run app.py
 
 ## 📊 Workflow
 
-```text
-Upload PDF
-      │
-      ▼
-Extract Text
-      │
-      ▼
-Split into Chunks
-      │
-      ▼
-Generate Embeddings
-      │
-      ▼
-Store in ChromaDB
-      │
-      ▼
-Ask Question
-      │
-      ▼
-Similarity Search
-      │
-      ▼
-OpenAI GPT
-      │
-      ▼
-Answer
-```
+ 
+<img width="1024" height="1536" alt="Copilot_20260729_225840" src="https://github.com/user-attachments/assets/e1fd75fb-d8fb-4c78-b876-5753748d29bc" />
+
 
 ---
 
@@ -186,9 +162,14 @@ Answer
 Add screenshots of your application here.
 
 - Home Page
+<img width="1918" height="906" alt="Screenshot 2026-07-29 225051" src="https://github.com/user-attachments/assets/fcf07bfe-c66c-4eef-803e-b2e4717b22c6" />
+
 - PDF Upload
-- Chat Interface
+<img width="1426" height="787" alt="Screenshot 2026-07-29 225129" src="https://github.com/user-attachments/assets/46e602cd-a78f-49bb-8655-ecc4514f23fa" />
+
 - AI Response
+<img width="1420" height="892" alt="Screenshot 2026-07-29 225213" src="https://github.com/user-attachments/assets/d1ac3a15-f10d-4a36-9465-dbef97ed2746" />
+
 
 ---
 
