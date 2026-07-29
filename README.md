@@ -152,7 +152,7 @@ streamlit run app.py
 ## 📊 Workflow
 
  
-<img width="1024" height="1536" alt="Copilot_20260729_225840" src="https://github.com/user-attachments/assets/e1fd75fb-d8fb-4c78-b876-5753748d29bc" />
+<img width="500" height="650" alt="Copilot_20260729_225840" src="https://github.com/user-attachments/assets/e1fd75fb-d8fb-4c78-b876-5753748d29bc" />
 
 
 ---
@@ -193,8 +193,8 @@ Add screenshots of your application here.
 
 **Shivani Yadav**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://www.linkedin.com/in/your-linkedin
+- GitHub: https://github.com/ShivaniBebi/AI-Knowledge-Assistant
+- LinkedIn: https://www.linkedin.com/in/shivani-yadav-30962b369/
 
 ---
 
