@@ -193,7 +193,7 @@ Add screenshots of your application here.
 
 **Shivani Yadav**
 
-- GitHub: https://github.com/ShivaniBebi/AI-Knowledge-Assistant
+- GitHub: https://github.com/Ohana-AI2007/AI-Knowledge-Assistant
 - LinkedIn: https://www.linkedin.com/in/shivani-yadav-30962b369/
 
 ---
